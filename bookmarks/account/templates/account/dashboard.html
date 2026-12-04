@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+    <h1>Dashboard</h1>
+    <p>Bem-vindo ao seu painel de controle. Você pode <a href="{% url 'edit' %}">editar suas informações
+     de perfil</a> ou <a href="{% url 'password_change' %}">alterar sua senha</a>.
+    </p>
+{% endblock %}
